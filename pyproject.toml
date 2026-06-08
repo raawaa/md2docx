@@ -1,0 +1,29 @@
+[project]
+name = "md2docx"
+version = "0.1.0"
+description = "将 Markdown 转换为格式化的 Word 公文文档（GB/T 9704-2012 风格）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    { name = "raawaa", email = "wenjie_yu@yeah.net" },
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Office Suites",
+    "Topic :: Text Processing",
+]
+dependencies = [
+    "python-docx>=1.2.0",
+]
+
+[project.scripts]
+md2docx = "md2docx.cli:main"
+
+[tool.hatch.build]
+exclude = [".python-version", "uv.lock"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
